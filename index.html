@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>🩸 Blood Bank Management | Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:,"> </head>
+<body>
+  <header>
+    <h1>Blood Bank Management System</h1>
+    <nav>
+      <a href="donor.html">Donor Registration</a>
+      <a href="receiver.html">Request Blood</a>
+      <a href="login.html">Admin Login</a>
+      <a href="signup.html">Admin Signup</a>
+    </nav>
+  </header>
+
+  <main id="homepage-grid">
+    <section class="hero" style="grid-column: 1 / -1;">
+      <h2>Welcome to the Community Blood Bank</h2>
+      <p>Quickly donate or request blood locally — our lightweight demo helps you record donations and track urgent requests.</p>
+      <div class="cta">
+        <a href="donor.html"><button>Register as Donor</button></a>
+        <a href="receiver.html"><button>Request Blood</button></a>
+      </div>
+    </section>
+    <section id="inventory">
+      <h2>Blood Inventory Status</h2>
+      <p>Current available units across all groups.</p>
+      <table id="inventory-table">
+        <thead>
+          <tr>
+            <th>Blood Group</th>
+            <th>Units Available</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          </tbody>
+      </table>
+    </section>
+
+    <section id="recent-requests">
+      <h2>Urgent Pending Requests</h2>
+      <p>View the most recent requests for blood.</p>
+      <ul id="requests-list">
+        </ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

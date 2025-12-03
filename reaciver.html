@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>🩸 Request Blood - Blood Bank</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <header>
+    <h1>Request Blood Units</h1>
+    <nav><a href="index.html">Home</a></nav>
+  </header>
+
+  <main class="form-page">
+    <section>
+      <h2>Patient Blood Request Form</h2>
+      <form id="request-form">
+        <label>Patient Name / Contact Name<input type="text" name="name" required></label>
+        <label>Contact Phone Number<input type="tel" name="phone" required></label>
+        
+        <label>Required Blood Group
+          <select name="blood_group" required>
+            <option value="">Select Group</option>
+            <option>A+</option><option>A-</option><option>B+</option><option>B-</option>
+            <option>AB+</option><option>AB-</option><option>O+</option><option>O-</option>
+          </select>
+        </label>
+        
+        <label>Units Needed
+          <input type="number" name="units_needed" value="1" min="1" required>
+        </label>
+        
+        <label>City/Location for Delivery<input type="text" name="city"></label>
+        
+        <div class="full-width">
+          <button type="submit">Submit Request</button>
+        </div>
+      </form>
+
+      <div id="request-msg" class="message"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

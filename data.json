@@ -1,0 +1,234 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "ajith u",
+      "email": "siddharath694@gmail.com",
+      "password": "$2a$10$qMTu6VBQQlbN8fVOEtNpv.ftLdMKKDCQGj2IFuYivF4/2o4sJVJEC",
+      "created_at": "2025-12-02T09:38:49.883Z",
+      "role": "user"
+    },
+    {
+      "id": 2,
+      "name": "ajith",
+      "email": "ajithu636323@gmail.com",
+      "password": "$2a$10$RhD/4JkecF8C6asEWlenseFFbPCcJOl0JCn7Dz30a7jIM1AW3Q2Me",
+      "created_at": "2025-12-02T09:53:12.442Z",
+      "role": "user"
+    },
+    {
+      "id": 3,
+      "name": "TestUser",
+      "email": "test+1764669879762@example.com",
+      "password": "$2a$10$RY9lptvdYu73c2bj1INb9uiXU2b3Q3JejQFhSg6fxanof0xXXjqfO",
+      "created_at": "2025-12-02T10:04:39.891Z",
+      "role": "user"
+    },
+    {
+      "id": 4,
+      "name": "Administrator",
+      "email": "admin@example.com",
+      "password": "$2a$10$EbM14FezKhDTQlcwweDh8.IYth60VtztFn9BT5lK9KDb9AlHgxVvi",
+      "role": "admin",
+      "created_at": "2025-12-02T10:05:21.962Z"
+    },
+    {
+      "id": 5,
+      "name": "TestUser",
+      "email": "test+1764669923330@example.com",
+      "password": "$2a$10$gZ6VbjZMxvr5NRc41peVMuVIEojIxHxSpaLqpPP6DjFMNrMFX2fQu",
+      "role": "user",
+      "created_at": "2025-12-02T10:05:23.446Z"
+    },
+    {
+      "id": 6,
+      "name": "ajith",
+      "email": "darshanuu43@gmail.com",
+      "password": "$2a$10$1/YrDQBlt4xRP16epKYum.pfhRKxVG0zMSsE9xKM7F3.uKgzoLLZC",
+      "role": "admin",
+      "created_at": "2025-12-02T10:24:09.711Z"
+    },
+    {
+      "id": 7,
+      "name": "ajith u",
+      "email": "gowdaajith222@gmail.com",
+      "password": "$2a$10$JysoLqx9dCyZ4xg1kVoSbuYJCi/MRKDhIYpfUY5uw3Hz8yjpciNZy",
+      "role": "admin",
+      "created_at": "2025-12-02T10:43:06.947Z"
+    },
+    {
+      "id": 8,
+      "name": "TestUser",
+      "email": "test+1764672666127@example.com",
+      "password": "$2a$10$5IM.GHqwVhvUklBZjy5yYeYEW02U4r.1wMrKp8EZKX4279TECD9ZW",
+      "role": "user",
+      "created_at": "2025-12-02T10:51:06.326Z"
+    },
+    {
+      "id": 9,
+      "name": "NewAdmin",
+      "email": "newadmin@example.com",
+      "password": "$2a$10$kFHTRg/bODUJY/pLGo5nPeR7bYwf.hePtlpm0RG66bKoNyLPjM/bO",
+      "role": "admin",
+      "created_at": "2025-12-02T10:51:31.047Z"
+    }
+  ],
+  "donors": [
+    {
+      "id": 1,
+      "name": "Amar",
+      "phone": "916363233507",
+      "email": "siddharath694@gmail.com",
+      "blood_group": "AB-",
+      "city": "davangere",
+      "units": 1,
+      "created_at": "2025-12-02T09:37:06.906Z"
+    },
+    {
+      "id": 2,
+      "name": "ajith",
+      "phone": "+9163525456",
+      "email": "ajithu636323@gmail.com",
+      "blood_group": "AB+",
+      "city": "daca",
+      "units": 1,
+      "created_at": "2025-12-02T09:53:55.831Z"
+    },
+    {
+      "id": 3,
+      "name": "AutoDonor",
+      "phone": "0001112222",
+      "email": "test+1764669879762@example.com",
+      "blood_group": "O+",
+      "city": "TestCity",
+      "units": 1,
+      "created_at": "2025-12-02T10:04:40.034Z"
+    },
+    {
+      "id": 4,
+      "name": "AutoDonor",
+      "phone": "0001112222",
+      "email": "test+1764669923330@example.com",
+      "blood_group": "O+",
+      "city": "TestCity",
+      "units": 1,
+      "created_at": "2025-12-02T10:05:23.566Z"
+    },
+    {
+      "id": 5,
+      "name": "ajith",
+      "phone": "+91646466364",
+      "email": "ajithu636323@gmail.com",
+      "blood_group": "O+",
+      "city": "daca",
+      "units": 1,
+      "created_at": "2025-12-02T10:29:27.643Z"
+    },
+    {
+      "id": 6,
+      "name": "AutoDonor",
+      "phone": "0001112222",
+      "email": "test+1764672666127@example.com",
+      "blood_group": "O+",
+      "city": "TestCity",
+      "units": 1,
+      "created_at": "2025-12-02T10:51:06.492Z"
+    }
+  ],
+  "requests": [
+    {
+      "id": 1,
+      "name": "ajith u",
+      "phone": "6363233507",
+      "blood_group": "A+",
+      "units_needed": 1,
+      "city": "davangere",
+      "status": "approved",
+      "created_at": "2025-12-02T09:37:46.603Z",
+      "approved_by": 6,
+      "approved_at": "2025-12-02T10:24:52.215Z"
+    },
+    {
+      "id": 2,
+      "name": "ajith",
+      "phone": "+91646466364",
+      "blood_group": "O+",
+      "units_needed": 1,
+      "city": "daca",
+      "status": "approved",
+      "created_at": "2025-12-02T09:54:21.361Z",
+      "approved_by": 6,
+      "approved_at": "2025-12-02T10:27:50.187Z"
+    },
+    {
+      "id": 3,
+      "name": "AutoRequest",
+      "phone": "0001113333",
+      "blood_group": "A+",
+      "units_needed": 1,
+      "city": "TestCity",
+      "status": "approved",
+      "created_at": "2025-12-02T10:04:40.040Z",
+      "approved_by": 7,
+      "approved_at": "2025-12-02T10:44:18.146Z"
+    },
+    {
+      "id": 4,
+      "name": "AutoRequest",
+      "phone": "0001113333",
+      "blood_group": "A+",
+      "units_needed": 1,
+      "city": "TestCity",
+      "status": "approved",
+      "created_at": "2025-12-02T10:05:23.572Z",
+      "approved_by": 6,
+      "approved_at": "2025-12-02T10:24:37.500Z"
+    },
+    {
+      "id": 5,
+      "name": "AutoRequest",
+      "phone": "0001113333",
+      "blood_group": "A+",
+      "units_needed": 1,
+      "city": "TestCity",
+      "status": "approved",
+      "created_at": "2025-12-02T10:51:06.500Z",
+      "approved_by": 4,
+      "approved_at": "2025-12-02T10:51:52.110Z"
+    }
+  ],
+  "inventory": [
+    {
+      "blood_group": "A+",
+      "units": 6
+    },
+    {
+      "blood_group": "A-",
+      "units": 5
+    },
+    {
+      "blood_group": "B+",
+      "units": 8
+    },
+    {
+      "blood_group": "B-",
+      "units": 4
+    },
+    {
+      "blood_group": "AB+",
+      "units": 7
+    },
+    {
+      "blood_group": "AB-",
+      "units": 3
+    },
+    {
+      "blood_group": "O+",
+      "units": 15
+    },
+    {
+      "blood_group": "O-",
+      "units": 3
+    }
+  ]
+}

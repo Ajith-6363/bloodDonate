@@ -1,0 +1,72 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Admin — Blood Bank Dashboard</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Admin Dashboard</h1>
+    <nav><a href="index.html">Home</a> <a href="login.html" id="admin-logout">Logout</a></nav>
+  </header>
+
+  <main>
+    <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1rem;flex-wrap:wrap;">
+      <button id="tab-pending" class="tab active">Pending</button>8
+      <button id="tab-approved" class="tab">Approved</button>
+      <button id="tab-rejected" class="tab">Rejected</button>
+      <button id="tab-donors" class="tab">Donors</button>
+    </div>
+
+    <section id="section-pending" class="admin-section">
+      <h2>Pending Requests</h2>
+      <p>Approve or reject pending requests. Approving will reduce the inventory.</p>
+      <div id="admin-msg" class="message"></div>
+      <table id="admin-requests-table">
+        <thead><tr><th>ID</th><th>Name</th><th>Phone</th><th>Group</th><th>Units</th><th>City</th><th>Created</th><th>Action</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section id="section-approved" class="admin-section" style="display:none;margin-top:1rem;">
+      <h2>Approved Requests</h2>
+      <table id="admin-approved-table">
+        <thead><tr><th>ID</th><th>Name</th><th>Phone</th><th>Group</th><th>Units</th><th>Approved At</th><th>Approved By</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section id="section-rejected" class="admin-section" style="display:none;margin-top:1rem;">
+      <h2>Rejected Requests</h2>
+      <table id="admin-rejected-table">
+        <thead><tr><th>ID</th><th>Name</th><th>Phone</th><th>Group</th><th>Units</th><th>Rejected At</th><th>Rejected By</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section id="section-donors" class="admin-section" style="display:none;margin-top:1rem;">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <h2>Donors</h2>
+        <button id="refresh-donors" class="secondary" style="font-size:0.8rem;padding:0.4rem 1rem;">Refresh List</button>
+      </div>
+      <p>Detailed list of donor registrations and donation history.</p>
+      <table id="admin-donors-table">
+        <thead><tr><th>ID</th><th>Name</th><th>Phone</th><th>Email</th><th>Blood Group</th><th>Units</th><th>City</th><th>Created</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section style="margin-top:1.2rem;">
+      <h2>Inventory</h2>
+      <table id="admin-inv-table">
+        <thead><tr><th>Blood Group</th><th>Units</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

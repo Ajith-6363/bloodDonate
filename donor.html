@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>🩸 Donor Registration - Blood Bank</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <header>
+    <h1>Donor Registration & Donation</h1>
+    <nav><a href="index.html">Home</a></nav>
+  </header>
+
+  <main class="form-page">
+    <section>
+        <h2>Register as a Donor</h2>
+          <p>Thanks for stepping up — please fill your details below and we'll record your donation safely.</p>
+          <div style="display:flex;align-items:center;gap:1rem;margin-bottom:.5rem;">
+            <div style="font-size:0.95rem;color:#555">Pending offline submissions:</div>
+            <strong id="pending-count">0</strong>
+            <button id="sync-pending" style="margin-left:0.5rem;padding:.5rem .8rem;" type="button">Sync now</button>
+          </div>
+          <form id="donor-form" class="card-form">
+            <label>Full Name<input type="text" name="name" placeholder="Jane Doe" required></label>
+            <label>Phone Number<input type="tel" name="phone" placeholder="+1 555 123 4567" required></label>
+            <label>Email Address<input type="email" name="email" placeholder="you@example.com"></label>
+
+            <label>Blood Group
+          <select name="blood_group" required>
+            <option value="">Select Group</option>
+            <option>A+</option><option>A-</option><option>B+</option><option>B-</option>
+            <option>AB+</option><option>AB-</option><option>O+</option><option>O-</option>
+          </select>
+        </label>
+        
+        <label>City/Location<input type="text" name="city"></label>
+        <label>Units to Donate (in ml/units)
+          <input type="number" name="units" value="1" min="1" required>
+        </label>
+        
+        <div class="full-width">
+          <button type="submit">Submit registration & donate</button>
+        </div>
+      </form>
+
+      <div id="donor-msg" class="message"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

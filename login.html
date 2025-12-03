@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Login — Blood Bank</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+</head>
+<body>
+  <header>
+    <h1>Log in</h1>
+    <nav><a href="index.html">Home</a></nav>
+  </header>
+
+  <main class="form-page">
+    <section>
+      <h2>Admin login</h2>
+      <p>Use your administrator credentials to access admin tools.</p>
+
+      <form id="login-form" class="card-form">
+        <label>Email address<input name="email" type="email" placeholder="you@example.com" required></label>
+        <label>Password<input name="password" type="password" placeholder="Your password" required></label>
+
+        <div class="full-width"><button type="submit">Sign in</button></div>
+      </form>
+
+      <div id="auth-msg" class="message"></div>
+      <p>Don't have an admin account? <a href="signup.html">Request admin signup</a> (requires admin code).</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

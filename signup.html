@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Create account — Blood Bank</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+</head>
+<body>
+  <header>
+    <h1>Create an account</h1>
+    <nav><a href="index.html">Home</a></nav>
+  </header>
+
+  <main class="form-page">
+    <section>
+      <h2>Admin sign up</h2>
+
+      <form id="signup-form" class="card-form">
+        <label>Full name<input name="name" type="text" placeholder="Jane Doe" required></label>
+        <label>Email address<input name="email" type="email" placeholder="you@example.com" required></label>
+      <p>Create an <strong>admin</strong> account. This signup will create an administrator account directly.</p>
+        <label>Password<input name="password" type="password" placeholder="Choose a secure password" required></label>
+
+        <div class="full-width"><button type="submit">Create account</button></div>
+      </form>
+
+      <div id="auth-msg" class="message"></div>
+      <p>Already have an account? <a href="login.html">Login</a></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
